@@ -23,7 +23,7 @@
 [[http://www.mindphp.com/forums/download/file.php?id=16093&sid=ff1b3cf085f1831dacb345aab3f01a01.png]]
 
 * หน้าจอการแสดงผลลัพธ์
-[[https://scontent.fbkk10-1.fna.fbcdn.net/v/t35.0-12/14963467_1462033663825846_2146370689_o.jpg?oh=e57ef6c1c8129aaa4f2789cad3a8ecdd&oe=581CFD87.jpg]]
+[[http://www.mx7.com/view2/zszkYrSUcjHvVxu9]]
 
 * Sample Code
      <!DOCTYPE html>
