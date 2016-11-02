@@ -17,7 +17,7 @@
 การใช้งาน TinyMCE Advanced บน wordpass
 1) เปิดใช้งาน TinyMCE Advanced จะมีเมนู TinyMCE Advanced เพิ่มมาใน Setting ให้เรากดเข้ามาในหน้า Setting ของ TinyMCE Advanced
 หลังจากนั้น ก็ให้เราเลือก Editor จาก Unused Buttons มาใส่ในช่องด้านบน แล้วกด Save Changes
-[[http://www.mindphp.com/forums/download/file.php?id=16091&t=1&sid=ff1b3cf085f1831dacb345aab3f01a01]]
+[[http://www.mindphp.com/forums/download/file.php?id=16091&t=1&sid=ff1b3cf085f1831dacb345aab3f01a01.png]]
 
 หลังจากตั้งค่าเสร็จแล้วลองมาที่เมนูหน้า ช่อง Editor ของเราก็จะเปลี่ยนไปตามที่เรากำหนด
 
