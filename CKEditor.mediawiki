@@ -1,4 +1,4 @@
-1. วิธีการติดตั้ง
+* วิธีการติดตั้ง
 
 - In order to create editor instances, load the usual CKEditor core script file as well as the jQuery Adapter file, in the following order
 
@@ -7,17 +7,17 @@
 
 - เราสามารถน้ำโค้ดข้างต้นไปแปะในเว็บของเราได้เลย
 
-2. การใช้งานเบื้องตื้น
+* การใช้งานเบื้องตื้น
 
 <img class="irc_mi iokqfRn8IoNA-pQOPx8XEepE" alt="ผลการค้นหารูปภาพสำหรับ ckeditor" style="margin-top: 117px;" onload="google.aft&amp;&amp;google.aft(this)" src="http://docs.ckeditor.com/guides/dev_installation/ckeditor_on_page.png" width="304" height="159"><img>
 
-3. หน้าจอแสดงผล
+* หน้าจอแสดงผล
 
 - กดที่ Source เพื่อนดู Source Code
 
 <img class="irc_mi ihFlHubDqnyE-pQOPx8XEepE" alt="ผลการค้นหารูปภาพสำหรับ ckeditor" style="margin-top: 119px;" onload="google.aft&amp;&amp;google.aft(this)" src="http://docs.ckeditor.com/guides/dev_fullpage/fullpage_01.png" width="304" height="155"><img>
 
-4. Sample Code
+* Sample Code
 
    
    <script type="text/javascript" src="/ckeditor/ckeditor.js"></script>
