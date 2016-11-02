@@ -1,0 +1,11 @@
+1. วิธีการติดตั้ง
+
+2. การใช้งานเบื้องตื้น
+
+3. หน้าจอแสดงผล
+
+4. Source Code
+
+     <script type="text/javascript" src="/ckeditor/ckeditor.js"></script>
+     <script type="text/javascript" src="/ckeditor/adapters/jquery.js"></script>
+ 
