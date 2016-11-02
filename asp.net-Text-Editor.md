@@ -5,5 +5,5 @@ Welcome to the asp.net **Text Editor** wiki!
 * ตัวอย่างการใช้งานเบื้องต้น
 * หน้าจอการแสดงผลลัพธ์
 * Sample Code
-     "<textarea id=”widgEditor”>Some Sample Text</textare>
+     "<textarea id=”widgEditor”>Some Sample Text</textarea>"
 * รายชื่อสมาชิก
