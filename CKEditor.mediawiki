@@ -13,7 +13,9 @@
 
 3. หน้าจอแสดงผล
 
+- กดที่ Source เพื่อนดู Source Code
 
+<img class="irc_mi ihFlHubDqnyE-pQOPx8XEepE" alt="ผลการค้นหารูปภาพสำหรับ ckeditor" style="margin-top: 119px;" onload="google.aft&amp;&amp;google.aft(this)" src="http://docs.ckeditor.com/guides/dev_fullpage/fullpage_01.png" width="304" height="155"><img>
 
 4. Sample Code
 
