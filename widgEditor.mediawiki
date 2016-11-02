@@ -7,6 +7,8 @@
 - Set default behaviour and textareas associated in the widgEditor settings at 
      admin/settings/widgeditors
 * ตัวอย่างการใช้งานเบื้องต้น
+You can try. >> http://themaninblue.com/experiment/widgEditor/ 
+
 * หน้าจอการแสดงผลลัพธ์
 [[http://blog.smartbear.com/wp-content/uploads/2013/09/Five-Free-JavaScript-Libraries-to-Add-Text-Editing-to-Your-Application-Fg01.png]]
 * Sample Code
