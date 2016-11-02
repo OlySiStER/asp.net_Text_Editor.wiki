@@ -9,6 +9,8 @@
 * ตัวอย่างการใช้งานเบื้องต้น
 You can try. >> http://themaninblue.com/experiment/widgEditor/ 
 
+<img class="irc_mi i7knoqJUOJP4-pQOPx8XEepE" alt="ผลการค้นหารูปภาพสำหรับ widgEditor" style="margin-top: 59px;" src="http://devzum.com/wp-content/uploads/2014/11/widgeditor-e1416226846404.png" onload="google.aft&amp;&amp;google.aft(this)" width="598" height="363"></img>
+
 * หน้าจอการแสดงผลลัพธ์
 [[http://blog.smartbear.com/wp-content/uploads/2013/09/Five-Free-JavaScript-Libraries-to-Add-Text-Editing-to-Your-Application-Fg01.png]]
 * Sample Code
