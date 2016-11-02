@@ -1,4 +1,4 @@
-1) widgEditor
+
 * วิธีการติดตั้ง
 
 - Enable the module.<br>
