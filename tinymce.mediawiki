@@ -23,7 +23,7 @@
 [[http://www.mindphp.com/forums/download/file.php?id=16093&sid=ff1b3cf085f1831dacb345aab3f01a01.png]]
 
 * หน้าจอการแสดงผลลัพธ์
-[[http://camo.githubusercontent.com/98491f9110bf9ef649cfdd4e0065e286af99368f/68747470733a2f2f7374617469632e636f676e6973747265616d65722e636f6d2f6d656e74696f6e2d706c7567696e2f6d656e74696f6e2d342e302e302e706e67.jpg]]
+<img src="https://camo.githubusercontent.com/98491f9110bf9ef649cfdd4e0065e286af99368f/68747470733a2f2f7374617469632e636f676e6973747265616d65722e636f6d2f6d656e74696f6e2d706c7567696e2f6d656e74696f6e2d342e302e302e706e67" alt="preview" data-canonical-src="https://static.cognistreamer.com/mention-plugin/mention-4.0.0.png" style="max-width:100%;">
 
 * Sample Code
      <!DOCTYPE html>
