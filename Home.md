@@ -1,1 +1,1 @@
-Welcome to the asp.net_Text_Editor wiki!
+Welcome to Text_Editor group.
