@@ -1,1 +1,1 @@
-Welcome to Text_Editor group.
+Welcome to Text Editor group.
