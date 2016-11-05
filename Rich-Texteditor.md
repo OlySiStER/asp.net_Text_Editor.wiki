@@ -9,21 +9,6 @@
 1.2 เพิ่ม Uploader httpModule ของ web.config httpModules รายการเพื่อให้ RichTextEditor เพื่ออัปโหลดแฟ้มขนาดใหญ่ คุณต้องเพิ่ม Uploader HttpModule โปรแกรมประยุกต์ของคุณ
 IIS 5.0, 6.0 and IIS 7.0 Classic mode
 
-<configuration>
-   <system.web>
-   <httpModules>
-   	<add name="UploadModule" type="RTE.UploadModule,RichTextEditor"/>
-   </httpModules>
-   </system.web>
-</configuration>
-IIS 7.0 Integrated mode
-<configuration>
-   <system.webServer>
-   <modules>
- 	<add name="UploadModule" type="RTE.UploadModule,RichTextEditor"/>
-   </modules>
-  </system.webServer>
-</configuration>
 
 * 2.วิธีการใช้ Editor in a MVC page (.cshtml)
  	a. เข้าระบบของโปรแกรม RichTextEditor control in MVC controller และ Editor.LoadFormData method to เพื่อดึงเนื้อหาจาก the RTE
@@ -36,7 +21,7 @@ ViewBag.Editor = Editor1.MvcGetString();
 
 
 * 3.หน้าจอการแสดงผลลัพธ์
-Default Toolbar Config
+
 
 * 4. Sample Code
 Editor Editor1 = new Editor(System.Web.HttpContext.Current, "Editor1");
